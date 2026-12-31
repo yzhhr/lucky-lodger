@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If this project helps your work, a citation is welcome."
+type: software
+title: "Lucky Lodger: an unofficial reinforcement-learning player for Luck be a Landlord"
+authors:
+  - alias: "yzhhr"
+    website: "https://github.com/yzhhr"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/yzhhr/lucky-lodger"
